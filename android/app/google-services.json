@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "259697364950",
+    "project_id": "b2b-app-3c397",
+    "storage_bucket": "b2b-app-3c397.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:259697364950:android:d69f6d1f317f7515315e77",
+        "android_client_info": {
+          "package_name": "com.example.new_pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDUPjJ0uN3GUnu23kY0tgMDd6ojBb4bwM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
